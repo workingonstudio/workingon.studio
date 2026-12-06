@@ -22,8 +22,8 @@ html[data-transitioning] [data-transition-wrapper] {
   --color-body: theme(colors.neutral.800);
   --color-muted: theme(colors.neutral.400);
   --color-contrast: theme(colors.white);
-  --color-main: theme(colors.neutral.50);
-  --color-surface: theme(colors.neutral.200);
+  --color-main: theme(colors.white);
+  --color-surface: theme(colors.neutral.50);
   --color-surface-border: theme(colors.neutral.200);
 }
 
