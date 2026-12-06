@@ -21,22 +21,20 @@ html[data-transitioning] [data-transition-wrapper] {
   --color-primary: theme(colors.blue.600);
   --color-body: theme(colors.neutral.800);
   --color-muted: theme(colors.neutral.400);
-  --color-contrast: theme(colors.blue.900);
+  --color-contrast: theme(colors.white);
   --color-main: theme(colors.neutral.50);
-  --color-surface: theme(colors.white);
+  --color-surface: theme(colors.neutral.200);
   --color-surface-border: theme(colors.neutral.200);
-  --bg-pattern: url("/images/background-light.svg");
 }
 
 .dark {
-  --color-primary: theme(colors.rose.500);
+  --color-primary: theme(colors.yellow.400);
   --color-body: theme(colors.neutral.100);
   --color-muted: theme(colors.neutral.400);
-  --color-contrast: theme(colors.white);
+  --color-contrast: theme(colors.yellow.950);
   --color-main: theme(colors.neutral.950);
   --color-surface: theme(colors.neutral.900);
-  --color-surface-border: theme(colors.neutral.800);
-  --bg-pattern: url("/images/background-dark.svg");
+  --color-surface-border: theme(colors.neutral.950);
 }
 
 @layer base {

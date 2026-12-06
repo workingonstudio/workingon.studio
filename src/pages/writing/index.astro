@@ -22,11 +22,11 @@ const sortedPosts = posts.sort(
   </PageHeader>
   <div class="grid gap-8 lg:grid-cols-2">
     {sortedPosts.map((post) => (
-      <div class="bg-surface squircle-3xl flex flex-col gap-4 p-6 lg:p-12">
-        <iconify-icon icon={post.data.icon} class="text-primary text-2xl" />
+      <div class="border border-surface squircle-3xl flex flex-col gap-4 p-6 lg:p-12">
+        <iconify-icon icon={post.data.icon} class="text-2xl" />
         <div class="flex min-h-20 flex-col gap-2">
           <a href={`/writing/${post.id}`} class="hover:underline">
-            <h3>{post.data.title}</h3>
+            <h3 class="text-primary">{post.data.title}</h3>
           </a>
           {post.data.description && <p>{post.data.description}</p>}
         </div>
