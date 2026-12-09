@@ -48,8 +48,8 @@ const projectData = await Promise.all(
   </PageHeader>
   <div class="grid gap-8 lg:grid-cols-2">
     {projectData.map(({ Content, ...project }) => (
-      <div class="bg-surface squircle-3xl flex flex-col gap-4 p-6 lg:p-12">
-        <iconify-icon icon={project.icon} class="text-primary text-2xl" />
+      <div class="border border-surface squircle-3xl flex flex-col gap-4 p-6 lg:p-12">
+        <iconify-icon icon={project.icon} class="text-2xl" />
         <div class="flex min-h-20 flex-col gap-2">
           <div class="flex flex-row items-center gap-3">
             <a
@@ -61,7 +61,7 @@ const projectData = await Promise.all(
               data-umami-event-project={project.title}
               data-umami-event-source="title"
             >
-              <h3>{project.title}.</h3>
+              <h3 class="text-primary">{project.title}.</h3>
             </a>
           </div>
           <p>{project.description}</p>
